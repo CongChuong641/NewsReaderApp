@@ -1,50 +1,40 @@
-# Welcome to your Expo app 👋
+# Offline News Reader (Ứng dụng đọc tin tức offline)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Đây là một dự án ứng dụng di động đơn giản được xây dựng bằng **React Native** và **Expo**, nhằm hoàn thành bài tập "Offline News Reader". Ứng dụng cho phép người dùng xem tin tức mới nhất từ một API công khai và có khả năng lưu trữ dữ liệu để đọc lại khi không có kết nối Internet.
 
-## Get started
+## ✨ Tính năng chính
 
-1. Install dependencies
+- **Tải tin tức từ API**: Ứng dụng kết nối đến Spaceflight News API để lấy danh sách các bài viết mới nhất khi có mạng.
+- **Cache dữ liệu offline**: Toàn bộ dữ liệu tin tức được tự động lưu vào bộ nhớ đệm của thiết bị (`AsyncStorage`). Khi mất kết nối Internet, ứng dụng sẽ hiển thị dữ liệu đã lưu gần nhất.
+- **Thông báo trạng thái offline**: Một banner thông báo rõ ràng sẽ xuất hiện trên đầu màn hình để người dùng biết họ đang ở chế độ offline.
+- **Điều hướng linh hoạt**: Người dùng có thể nhấn vào một bài viết trong danh sách để xem chi tiết nội dung.
+- **Xem bài viết gốc**: Tại màn hình chi tiết, có một nút cho phép mở bài viết gốc trong trình duyệt web của thiết bị.
 
-   ```bash
-   npm install
-   ```
+## 🛠️ Công nghệ sử dụng
 
-2. Start the app
+- **Framework**: React Native with Expo
+- **Ngôn ngữ**: TypeScript
+- **Điều hướng (Navigation)**: Expo Router
+- **Lưu trữ cục bộ (Local Storage)**: `@react-native-async-storage/async-storage`
+- **Kiểm tra kết nối mạng**: `@react-native-community/netinfo`
 
-   ```bash
-   npx expo start
-   ```
+## 🚀 Hướng dẫn cài đặt và chạy dự án
 
-In the output, you'll find options to open the app in a
+1.  **Tải mã nguồn**:
+    Tải và giải nén file ZIP của dự án.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+2.  **Di chuyển vào thư mục dự án**:
+    Mở Terminal (hoặc PowerShell) và di chuyển vào thư mục gốc của dự án.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
-## Get a fresh project
+3.  **Cài đặt các gói phụ thuộc**:
+    Chạy lệnh sau để cài đặt tất cả các thư viện cần thiết.
+    npm install
 
-When you're ready, run:
+4.  **Chạy ứng dụng**:
+    Khởi động server phát triển của Expo.
+    npx expo start
 
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+5.  **Mở ứng dụng trên máy ảo hoặc thiết bị thật**:
+    - Nhấn phím `a` để chạy trên máy ảo Android (cần cài đặt Android Studio).
+    - Hoặc, quét mã QR bằng ứng dụng Expo Go trên điện thoại của bạn.
